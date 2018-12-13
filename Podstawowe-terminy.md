@@ -31,14 +31,14 @@ Maven to narzędzie automatyzujące budowę oprogramowania. Poszczególne funkcj
 
 Fazy domyślnego (default) cyklu życia:
 
-validate – sprawdza poprawność projektu;
-compile – kompiluje kod źródłowy;
-test – wykonuje testy jednostkowe;
-package – pakuje skompilowany kod w paczki dystrybucyjne (np. Jar, war);
-integration-test – deployuje paczkę w środowisku testów integracyjnych;
-verify – sprawdza poprawność paczki;
-install – umieszcza paczkę w lokalnym repozytorium aby mogła być używana przez inne moduły;
-deploy – umieszcza (publikuje) paczkę w zdalnym repozytorium.
+- validate – sprawdza poprawność projektu;
+- compile – kompiluje kod źródłowy;
+- test – wykonuje testy jednostkowe;
+- package – pakuje skompilowany kod w paczki dystrybucyjne (np. Jar, war);
+- integration-test – deployuje paczkę w środowisku testów integracyjnych;
+- verify – sprawdza poprawność paczki;
+- install – umieszcza paczkę w lokalnym repozytorium aby mogła być używana przez inne moduły;
+- deploy – umieszcza (publikuje) paczkę w zdalnym repozytorium.
 
 Wtyczki, których używamy:
 - Maven Enforcer Plugin - wtyczka, która zapewewnia kontrolę nad pewnymi ograniczeniami środowiskowymi, takimi jak wersja Mavena, JDK czy rodzina systemu operacyjnego.
