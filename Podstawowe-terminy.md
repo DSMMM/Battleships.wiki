@@ -16,6 +16,16 @@ Po udanej próbie połączenia serwera wiąże gniazdo klienta ze swoim portem. 
 
 Implementacja w naszej aplikacji korzysta z biblioteki java.net z jej niskopoziomowej części, a mianowicie:
 - Socket - gniazdo klienta
+
+ konstruktor: **Socket(String host, int port)**
+
+ utworzenie strumienia wejścia/wyjścia: **getInputStream()/getOutputStream()**
+
 - ServerSocket - gniazdo serwera
+ 
+ konstruktor: **ServerSocket(int port)**
+
+ akceptowanie próby nawiązania połączenia przez klientów: **accept()**
+
 
 
