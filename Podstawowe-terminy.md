@@ -27,7 +27,18 @@ Implementacja w naszej aplikacji korzysta z biblioteki java.net z jej niskopozio
 
  akceptowanie próby nawiązania połączenia przez klientów: **accept()**
 # Maven
-Maven to narzędzie automatyzujące budowę oprogramowania na platformę Java. Poszczególne funkcje Mavena realizowane są poprzez wtyczki, które są automatycznie pobierane przy ich pierwszym wykorzystaniu. Plik określający sposób budowy aplikacji nosi nazwę POM-u (ang. Project Object Model).
+Maven to narzędzie automatyzujące budowę oprogramowania. Poszczególne funkcje Mavena realizowane są poprzez wtyczki, które są automatycznie pobierane przy ich pierwszym wykorzystaniu. Plik określający sposób budowy aplikacji nosi nazwę POM-u (ang. Project Object Model).
+
+Fazy domyślnego (default) cyklu życia:
+
+validate – sprawdza poprawność projektu;
+compile – kompiluje kod źródłowy;
+test – wykonuje testy jednostkowe;
+package – pakuje skompilowany kod w paczki dystrybucyjne (np. Jar, war);
+integration-test – deployuje paczkę w środowisku testów integracyjnych;
+verify – sprawdza poprawność paczki;
+install – umieszcza paczkę w lokalnym repozytorium aby mogła być używana przez inne moduły;
+deploy – umieszcza (publikuje) paczkę w zdalnym repozytorium.
 
 Wtyczki, których używamy:
 - Maven Enforcer Plugin - wtyczka, która zapewewnia kontrolę nad pewnymi ograniczeniami środowiskowymi, takimi jak wersja Mavena, JDK czy rodzina systemu operacyjnego.
