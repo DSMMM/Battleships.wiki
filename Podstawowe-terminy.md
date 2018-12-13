@@ -15,9 +15,7 @@ Komunikacja:
 Po udanej próbie połączenia serwera wiąże gniazdo klienta ze swoim portem. Od tej pory gniazdo klienta oraz serwera mogą czytać/pisać do siebie
 
 Implementacja w naszej aplikacji korzysta z biblioteki java.net z jej niskopoziomowej części, a mianowicie:
-
--Socket - gniazdo klienta
-
--ServerSocket - gniazdo serwera
+- Socket - gniazdo klienta
+- ServerSocket - gniazdo serwera
 
 
