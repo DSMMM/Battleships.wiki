@@ -36,4 +36,7 @@ Wtyczki, których używamy:
 - Maven Surefire Plugin - wtyczka używana podczas fazy testowej cyklu budowy w celu wykonania testów jednostkowych aplikacji. Generuje raporty w dwóch różnych formatach plików: txt i xml.
 - Maven JAR plugin - wtyczka zapewna możliwość budowania plików JAR.
 
+Nasz projekt ma 2 moduły. Używamy:
+The dependency management - sekcja zarządzania zależnościami to mechanizm centralizacji informacji o zależnościach.Przy kilku projektach, które dziedziczą wspólnego rodzica, możliwe jest umieszczenie wszystkich informacji o zależności we wspólnym POM. 
+The plugin management - umożliwia skonfigurowanie wtyczek w projektcie głównym i dziedziczenie tej konfiguracji przez moduły podrzędne.
 
