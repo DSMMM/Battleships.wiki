@@ -5,6 +5,22 @@
 * Jak są zabezpieczone serwery? - Firewall
 # Jenkins
 Program do ciągłej integracji. Organizuje walidację i instalację na serwerze nowych wersji rozwijanego oprogramowania.
+
+Jak to narazie chodzi:
+1. Battleship jar:
+- wyłącza apkę serwerową
+- usuwa ją
+- pobiera repozytorium z gita z mastera
+- mvn clean install
+- kopiuje apkę serwerową na serwer z tomcatem
+- archiwizuje plik klienta u siebie (jenkins)
+- odpala battleship run i battleship client
+2. Battleship run
+- odpala na serwerze tomcata skrypt który odpala apkę serwerową (java -jar ...)
+3. Battleship client
+- usuwa starego klienta z serwera tomcata
+- kopiuje plik klienta na serwer tomcata (skąd można go pobrać przez naszą stronę)
+
 # JavaFX
 Jest to zbiór grafik i pakietów multimedialnych, które umożliają deweloperom m.in. projketowanie, tworzenie, testowanie, debugowanie i wdrażanie aplikacji klienckich, które działają konsekwentnie na różnych platformach. Oracle oświadczyło, że od Javy 8 staje się to rekomendowana biblioteka tworzenia graficznego interfejsu użytkownika (wcześniej był to Swing i AWT). JavaFX była dostępna w Javie już wcześniej, jednak dopiero w wersji 8 weszła do zestawu bibliotek podstawowych. Podstawowym narzędziem do tworzenia aplikacji w Javie FX jest Scene Builder, który w łatwy i przyjemny sposób pomaga stworzyć graficzny interfejs, tworzy plik fxml z ustawieniami oraz klasę obsługującą zdarzenia (np. naciśnięcie przycisku).
 # Gniazda sieciowe
