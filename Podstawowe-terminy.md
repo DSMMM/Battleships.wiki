@@ -26,6 +26,14 @@ Implementacja w naszej aplikacji korzysta z biblioteki java.net z jej niskopozio
  konstruktor: **ServerSocket(int port)**
 
  akceptowanie próby nawiązania połączenia przez klientów: **accept()**
+# Maven
+Maven to narzędzie automatyzujące budowę oprogramowania na platformę Java. Poszczególne funkcje Mavena realizowane są poprzez wtyczki, które są automatycznie pobierane przy ich pierwszym wykorzystaniu. Plik określający sposób budowy aplikacji nosi nazwę POM-u (ang. Project Object Model).
 
+Wtyczki, których używamy:
+- Maven Enforcer Plugin - wtyczka, która zapewewnia kontrolę nad pewnymi ograniczeniami środowiskowymi, takimi jak wersja Mavena, JDK czy rodzina systemu operacyjnego.
+- Maven Compiler Plugin - wtyczka używana do kompilowania projektu.
+- Maven Resources Plugin - wtyczka, która obsługuje kopiowanie zasobów projektu do katalogu wyjściowego. (2 rodzaje zasobów główne i testowe)
+- Maven Surefire Plugin - wtyczka używana podczas fazy testowej cyklu budowy w celu wykonania testów jednostkowych aplikacji. Generuje raporty w dwóch różnych formatach plików: txt i xml.
+- Maven JAR plugin - wtyczka zapewna możliwość budowania plików JAR.
 
 
