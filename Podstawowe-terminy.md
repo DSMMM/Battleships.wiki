@@ -7,7 +7,7 @@
 Program do ciągłej integracji. Organizuje walidację i instalację na serwerze nowych wersji rozwijanego oprogramowania.
 # JavaFX
 Jest to zbiór grafik i pakietów multimedialnych, które umożliają deweloperom m.in. projketowanie, tworzenie, testowanie, debugowanie i wdrażanie aplikacji klienckich, które działają konsekwentnie na różnych platformach. Oracle oświadczyło, że od Javy 8 staje się to rekomendowana biblioteka tworzenia graficznego interfejsu użytkownika (wcześniej był to Swing i AWT). JavaFX była dostępna w Javie już wcześniej, jednak dopiero w wersji 8 weszła do zestawu bibliotek podstawowych. Podstawowym narzędziem do tworzenia aplikacji w Javie FX jest Scene Builder, który w łatwy i przyjemny sposób pomaga stworzyć graficzny interfejs, tworzy plik fxml z ustawieniami oraz klasę obsługującą zdarzenia (np. naciśnięcie przycisku).
-# GniazdaSieciowe
+# Gniazda sieciowe
 Gniazdo jest punktem końcowym dwukierunkowej komunikacji pomiędzy odległymi procesami.
 Komunikacja: 
 - gniazdo serwera - uruchomione na komputerze/serwerze o danym IP, ustawione na konkretnym porcie czeka na klienta, który spróbuje się połączyć
