@@ -11,7 +11,7 @@ Jest to zbiór grafik i pakietów multimedialnych, które umożliają dewelopero
 Gniazdo jest punktem końcowym dwukierunkowej komunikacji pomiędzy odległymi procesami.
 Komunikacja: 
 - gniazdo serwera - uruchomione na komputerze/serwerze o danym IP, ustawione na konkretnym porcie czeka na klienta, który spróbuje się połączyć
-- gniazdo klienta - nawiązuje połączenie z gniazdem serwera znając jego adres (IP) oraz port
+- gniazdo klienta - nawiązuje połączenie z gniazdem serwera znając jego adres (IP) oraz port. 
 Po udanej próbie połączenia serwera wiąże gniazdo klienta ze swoim portem. Od tej pory gniazdo klienta oraz serwera mogą czytać/pisać do siebie
 
 Implementacja w naszej aplikacji korzysta z biblioteki java.net z jej niskopoziomowej części, a mianowicie:
@@ -19,7 +19,7 @@ Implementacja w naszej aplikacji korzysta z biblioteki java.net z jej niskopozio
 
  konstruktor: **Socket(String host, int port)**
 
- utworzenie strumienia wejścia/wyjścia: **getInputStream()/getOutputStream()**
+ utworzenie strumienia wejścia/wyjścia: **getInputStream() / getOutputStream()**
 
 - ServerSocket - gniazdo serwera
  
