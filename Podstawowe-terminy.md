@@ -8,7 +8,7 @@ Program do ciągłej integracji. Organizuje walidację i instalację na serwerze
 
 Jak to narazie chodzi:
 1. Battleship jar:
-- wyłącza apkę serwerową (kill)
+- wyłącza apkę serwerową 
 - usuwa ją
 - pobiera repozytorium z gita z mastera
 - mvn clean install
