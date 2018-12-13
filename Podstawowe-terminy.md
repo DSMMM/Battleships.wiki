@@ -5,6 +5,7 @@
 * Jak są zabezpieczone serwery? - Firewall
 # Jenkins
 Program do ciągłej integracji. Organizuje walidację i instalację na serwerze nowych wersji rozwijanego oprogramowania.
+
 Wtyczki z których korzystamy (poza wbudowanymi):
 - Build Timeout
 - Copy Artifact Plugin
