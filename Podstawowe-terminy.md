@@ -27,7 +27,27 @@ Jak to narazie chodzi:
 - kopiuje plik klienta na serwer tomcata (skąd można go pobrać przez naszą stronę)
 
 # JavaFX
-Jest to zbiór grafik i pakietów multimedialnych, które umożliają deweloperom m.in. projketowanie, tworzenie, testowanie, debugowanie i wdrażanie aplikacji klienckich, które działają konsekwentnie na różnych platformach. Oracle oświadczyło, że od Javy 8 staje się to rekomendowana biblioteka tworzenia graficznego interfejsu użytkownika (wcześniej był to Swing i AWT). JavaFX była dostępna w Javie już wcześniej, jednak dopiero w wersji 8 weszła do zestawu bibliotek podstawowych. Podstawowym narzędziem do tworzenia aplikacji w Javie FX jest Scene Builder, który w łatwy i przyjemny sposób pomaga stworzyć graficzny interfejs, tworzy plik fxml z ustawieniami oraz klasę obsługującą zdarzenia (np. naciśnięcie przycisku).
+**How it works?**
+A JavaFX GUI Program extends from javafx.application.Application (Java8) or uses JavaFX library.
+The main() method calls the static launch() method with the command line parameters. The launch() method is a static method located in the Application class. This method launches the JavaFX runtime and your JavaFX application.
+
+**What is FXML?**
+FXML is an XML-based user interface markup language created by Oracle Corporation for defining the user interface of a JavaFX application. 
+
+**What is a controller in JavaFX?**
+That is a class that refers to an FMXL file and uses information from it. The controller class uses a @FXML annotation on some members. The @FXML annotation can be used on fields and methods. It cannot be used on classes and constructors. By using a @FXML annotation on a member, you are declaring that the FXML loader can access the member even if it is private.
+
+**Is a controller part of the MVC pattern?**
+Can be:)
+
+**How is text field coded, that if I type and press Enter, my text gets send?**
+pokazać w kodzie
+
+**How is my username added to every single message?**
+TODO: mariusz możesz opisać? 
+
+
+
 # Gniazda sieciowe
 Gniazdo jest punktem końcowym dwukierunkowej komunikacji pomiędzy odległymi procesami.
 Komunikacja: 
