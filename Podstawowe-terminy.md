@@ -87,7 +87,9 @@ Wtyczki, których używamy:
 - Maven Resources Plugin - wtyczka, która obsługuje kopiowanie zasobów projektu do katalogu wyjściowego. (2 rodzaje zasobów główne i testowe)
 - Maven Surefire Plugin - wtyczka używana podczas fazy testowej cyklu budowy w celu wykonania testów jednostkowych aplikacji. Generuje raporty w dwóch różnych formatach plików: txt i xml.
 - Maven JAR plugin - wtyczka zapewna możliwość budowania plików JAR.
+- Maven Assembly Plugin - wtyczka pozwala na budowanie "fat jar", czyli pliku jar z dołączonymi zależnościami od bibliotek zewnętrznych - by działała JavaFX na kompach z Javą wyższą niż 1.8
+- JaCoCo - wtyczka do generowania raportów z pokrycia kodu testami (w html, są w katalogu target/site/jacoco) oraz do wymuszania określonego poziomu pokrycia by przeszło budowanie projektu przez Mavena. 
 
 Nasz projekt ma 2 moduły. Używamy:
-The plugin management - umożliwia skonfigurowanie wtyczek w projektcie głównym i dziedziczenie tej konfiguracji przez moduły podrzędne.
+The plugin management - umożliwia skonfigurowanie wtyczek w projekcie głównym i dziedziczenie tej konfiguracji przez moduły podrzędne.
 
