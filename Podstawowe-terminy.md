@@ -44,7 +44,10 @@ Can be:)
 pokazać w kodzie
 
 **How is my username added to every single message?**
-TODO: mariusz możesz opisać? 
+Zobaczyć client initializer:
+ void sendMessage(String userInput) {
+        out.println(Prefix.CHAT.cipher(name + ": " + userInput));
+    }
 
 
 
